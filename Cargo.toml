@@ -1,0 +1,10 @@
+[package]
+name = "monosynth"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cpal = "0.15"
+thiserror = "2"
+atomic_float = "1"
+ringbuf = "0.4"
